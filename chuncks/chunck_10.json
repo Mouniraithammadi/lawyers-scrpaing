@@ -1,0 +1,1353 @@
+[
+    {
+        "Name": "Carl Philip Marcellino",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10020-ny-carl-marcellino-968275.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_carl_marcellino_968275_1522954490.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 25 years",
+        "Practice": "Practice Areas:\u00a0 Business, Corporate & Incorporation, Venture Capital and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Location": [
+                {
+                    "address_id": 28004,
+                    "standardized": "1251 Avenue Of The Americas, New York, NY, 10020",
+                    "latlong": [
+                        40.76049,
+                        -73.98184
+                    ]
+                },
+                {
+                    "lawyer_id": 4712429,
+                    "address_id": 8176511,
+                    "standardized": "1 World Trade Center, Suite 8500, New York, NY",
+                    "latlong": [
+                        "40.712133",
+                        "-74.013303"
+                    ],
+                    "review_count": "13",
+                    "review_score": "5.0",
+                    "claimed_by": 2961539,
+                    "lawyer_name": "Dmitriy Ishimbayev",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_dmitriy_ishimbayev_4712429_1720194831.jpg"
+                },
+                {
+                    "lawyer_id": 1598504,
+                    "address_id": 10772058,
+                    "standardized": "14 Penn Plaza, Suite 1800, New York, NY",
+                    "latlong": [
+                        "40.751807",
+                        "-73.991746"
+                    ],
+                    "review_count": "95",
+                    "review_score": "4.947368421052632",
+                    "claimed_by": 689795,
+                    "lawyer_name": "E. Davidoff",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_marty_davidoff_1598504_1663000674.jpg"
+                },
+                {
+                    "lawyer_id": 4976534,
+                    "address_id": 11682001,
+                    "standardized": "485 Madison Avenue, New York, NY",
+                    "latlong": [
+                        "40.758809",
+                        "-73.974486"
+                    ],
+                    "review_count": "10",
+                    "review_score": "5.0",
+                    "claimed_by": 4897659,
+                    "lawyer_name": "Randall Tesser",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_randall_tesser_4976534_1695411792.jpg"
+                },
+                {
+                    "lawyer_id": 4546460,
+                    "address_id": 8481602,
+                    "standardized": "505 8th Avenue, Suite 1801, New York, NY",
+                    "latlong": [
+                        "40.753175",
+                        "-73.993112"
+                    ],
+                    "review_count": "90",
+                    "review_score": "4.967741935483871",
+                    "claimed_by": 2518682,
+                    "lawyer_name": "Gigio Ninan",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_gigio_ninan_4546460_1681243560.jpg"
+                },
+                {
+                    "lawyer_id": 1848744,
+                    "address_id": 9749924,
+                    "standardized": "18 East 41st St., 6th Floor, New York, NY",
+                    "latlong": [
+                        "40.752186",
+                        "-73.980486"
+                    ],
+                    "review_count": "50",
+                    "review_score": "5.0",
+                    "claimed_by": 411022,
+                    "lawyer_name": "Antranig Garibian",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_antranig_garibian_1848744_1522962296.jpg"
+                }
+            ],
+            "Licenses": [
+                {
+                    "Title": "Licensed in New York\nfor 25 years",
+                    "State": "New York",
+                    "Acquired Date": "2000",
+                    "Status Pill": "Currently Registered",
+                    "Status Note": "No misconduct found"
+                }
+            ],
+            "Practice Areas": [
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                }
+            ]
+        }
+    },
+    {
+        "Name": "Sol Leidike Irvine",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10038-ny-sol-irvine-958675.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_sol_irvine_958675_1522956488.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 26 years",
+        "Practice": "Practice Areas:\u00a0 Business",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": "Prior to founding Yuson & Irvine, Sol was a member of the Outsourcing, Emerging Business and Technology practice at Morgan Lewis & Bockius. Sol brings deep technical knowledge to the legal issues unique to enterprise technology purchasing, IT and business process outsourcing, web and network services, data management, privacy and data protection.\n\nSol\u2019s experience spans a wide range of technical disciplines. From the start of his legal career, he has focused on the intersections of law and leading edge technologies. Recognizing that traditional approaches to commercial agreements are inadequate for handling today\u2019s innovative technologies, Sol believes in developing sensible contract approaches to fit modern technology products and IT service delivery models.",
+            "Address": null,
+            "Location": [
+                {
+                    "address_id": 113983,
+                    "standardized": "71 Nassau Street 3C, New York, NY, 10038",
+                    "latlong": [
+                        40.70958,
+                        -74.00836
+                    ]
+                },
+                {
+                    "lawyer_id": 909637,
+                    "address_id": 90215,
+                    "standardized": "100 Park Avenue, 16th Floor, New York, NY",
+                    "latlong": [
+                        "40.752103",
+                        "-73.978666"
+                    ],
+                    "review_count": "13",
+                    "review_score": "5.0",
+                    "claimed_by": 18849,
+                    "lawyer_name": "Leonard Lesser",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_leonard_lesser_909637_1522959463.jpg"
+                },
+                {
+                    "lawyer_id": 779476,
+                    "address_id": 65968,
+                    "standardized": "100 Wall Street, Suite 900, New York, NY",
+                    "latlong": [
+                        "40.705099",
+                        "-74.007102"
+                    ],
+                    "review_count": "20",
+                    "review_score": "4.9",
+                    "claimed_by": 310097,
+                    "lawyer_name": "Louis Black",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_louis_black_779476_1548191238.jpg"
+                },
+                {
+                    "lawyer_id": 4530478,
+                    "address_id": 10459737,
+                    "standardized": "276 Fifth Avenue, Suite 704, New York, NY",
+                    "latlong": [
+                        "40.745892",
+                        "-73.986922"
+                    ],
+                    "review_count": "79",
+                    "review_score": "5.0",
+                    "claimed_by": 4812018,
+                    "lawyer_name": "Louis Russo",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_louis_russo_4530478_1555952441.jpg"
+                },
+                {
+                    "lawyer_id": 4699110,
+                    "address_id": 10918309,
+                    "standardized": "633 Third Avenue, New York, NY",
+                    "latlong": [
+                        "40.749712",
+                        "-73.974783"
+                    ],
+                    "review_count": "133",
+                    "review_score": "5.0",
+                    "claimed_by": 2915457,
+                    "lawyer_name": "John Kiritsis",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_john_kiritsis_4699110_1697881000.jpg"
+                },
+                {
+                    "lawyer_id": 939037,
+                    "address_id": 6136379,
+                    "standardized": "1250 Broadway FL 36, New York, NY",
+                    "latlong": [
+                        "40.747687",
+                        "-73.987877"
+                    ],
+                    "review_count": "6",
+                    "review_score": "5.0",
+                    "claimed_by": 139663,
+                    "lawyer_name": "Daniel Abrams",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_daniel_abrams_939037_1629235389.jpg"
+                }
+            ],
+            "Licenses": [
+                {
+                    "Title": "Licensed in New York\nfor 26 years",
+                    "State": "New York",
+                    "Acquired Date": "1999",
+                    "Status Pill": "Due to Reregister within 30 days of Birthday",
+                    "Status Note": "No misconduct found"
+                }
+            ],
+            "Practice Areas": [
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": "Enterprise technology purchasing, IT and business process outsourcing, web and network services, data management, privacy and data protection"
+                }
+            ]
+        }
+    },
+    {
+        "Name": "Anand Ahuja",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/11801-ny-anand-ahuja-1473615.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_anand_ahuja_1473615_1522956280.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 27 years",
+        "Practice": "Practice Areas:\u00a0 Business, Divorce & Separation, Immigration and more",
+        "Website": null,
+        "Rate": "5.0",
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Location": [
+                {
+                    "address_id": 3864493,
+                    "standardized": "76 North Broadway., Hicksville, NY, 11801",
+                    "latlong": [
+                        40.770304,
+                        -73.526605
+                    ]
+                },
+                {
+                    "lawyer_id": 1788454,
+                    "address_id": 8054378,
+                    "standardized": "666 Old Country Road, Suite 304, Garden City, NY",
+                    "latlong": [
+                        "40.743286",
+                        "-73.613075"
+                    ],
+                    "review_count": "19",
+                    "review_score": "4.947368421052632",
+                    "claimed_by": 2828026,
+                    "lawyer_name": "Adam Schneid",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_adam_schneid_1788454_1522961624.jpg"
+                },
+                {
+                    "lawyer_id": 915901,
+                    "address_id": 90227,
+                    "standardized": "425 Broadhollow Road, Suite 416, Melville, NY",
+                    "latlong": [
+                        "40.776823",
+                        "-73.419288"
+                    ],
+                    "review_count": "38",
+                    "review_score": "5.0",
+                    "claimed_by": 499722,
+                    "lawyer_name": "Michael Rubenfeld",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_michael_rubenfeld_915901_1522958702.jpg"
+                },
+                {
+                    "lawyer_id": 851826,
+                    "address_id": 87519,
+                    "standardized": "1225 Franklin Ave, Suite 205, Garden City, NY",
+                    "latlong": [
+                        "40.73434",
+                        "-73.63742"
+                    ],
+                    "review_count": "36",
+                    "review_score": "4.888888888888889",
+                    "claimed_by": 636120,
+                    "lawyer_name": "Elena Greenberg",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_elena_greenberg_851826_1522956534.jpg"
+                },
+                {
+                    "lawyer_id": 3996202,
+                    "address_id": 4979302,
+                    "standardized": "2 Hillside Avenue, Suite C, Williston Park, NY",
+                    "latlong": [
+                        "40.758074",
+                        "-73.639821"
+                    ],
+                    "review_count": "43",
+                    "review_score": "4.651162790697675",
+                    "claimed_by": 381282,
+                    "lawyer_name": "Byron Divins",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_byron_divins_3996202_1638559447.jpg"
+                },
+                {
+                    "lawyer_id": 997599,
+                    "address_id": 5828309,
+                    "standardized": "405 RXR Plaza, Uniondale, NY",
+                    "latlong": [
+                        "40.720198",
+                        "-73.58389"
+                    ],
+                    "review_count": "31",
+                    "review_score": "4.612903225806452",
+                    "claimed_by": 975176,
+                    "lawyer_name": "David Badanes",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_david_badanes_997599_1632258635.jpg"
+                }
+            ],
+            "Licenses": [
+                {
+                    "Title": "Licensed in Virginia\nfor 25 years",
+                    "State": "Virginia",
+                    "Acquired Date": "1999",
+                    "Status Pill": "Active",
+                    "Status Note": "No misconduct found"
+                },
+                {
+                    "Title": "Licensed in New York\nfor 27 years",
+                    "State": "New York",
+                    "Acquired Date": "1998",
+                    "Status Pill": "Currently Registered",
+                    "Status Note": "No misconduct found"
+                },
+                {
+                    "Title": "Licensed in Connecticut\nfor 27 years",
+                    "State": "Connecticut",
+                    "Acquired Date": "1997",
+                    "Status Pill": "Active",
+                    "Status Note": "No misconduct found"
+                }
+            ],
+            "Practice Areas": [
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                }
+            ]
+        }
+    },
+    {
+        "Name": "Richard Edward Scrimale",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/13202-ny-richard-scrimale-922818.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 31 years",
+        "Practice": "Practice Areas:\u00a0 Business, Tax, Estate Planning",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Location": [
+                {
+                    "address_id": 90601,
+                    "standardized": "1500 AXA Tower I 100 Madison St, Syracuse, NY, 13202",
+                    "latlong": [
+                        43.0467,
+                        -76.1504
+                    ]
+                },
+                {
+                    "lawyer_id": 3803530,
+                    "address_id": 9201704,
+                    "standardized": "110 West Fayette Street, One Lincoln Center, Suite 1000, Syracuse, NY",
+                    "latlong": [
+                        "43.048966",
+                        "-76.153103"
+                    ],
+                    "review_count": "34",
+                    "review_score": "4.9393939393939394",
+                    "claimed_by": 4028332,
+                    "lawyer_name": "Emilee Hatch",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_emilee_hatch_3803530_1522963586.jpg"
+                }
+            ],
+            "Licenses": [
+                {
+                    "Title": "Licensed in New York\nfor 31 years",
+                    "State": "New York",
+                    "Acquired Date": "1994",
+                    "Status Pill": "Currently Registered",
+                    "Status Note": "No misconduct found"
+                }
+            ],
+            "Practice Areas": [
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": "31 years"
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": "31 years"
+                },
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": "31 years"
+                }
+            ]
+        }
+    },
+    {
+        "Name": "Mark I. Lev",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10119-ny-mark-lev-863994.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 40 years",
+        "Practice": "Practice Areas:\u00a0 Business",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Location": [
+                {
+                    "address_id": 943373,
+                    "standardized": "1 Penn Plaza, Suite 2411, New York, NY, 10119-0002",
+                    "latlong": [
+                        40.75127,
+                        -73.99165
+                    ]
+                },
+                {
+                    "lawyer_id": 900408,
+                    "address_id": 90898,
+                    "standardized": "521 Fifth Avenue, Suite 1700, New York, NY",
+                    "latlong": [
+                        "40.754161",
+                        "-73.979801"
+                    ],
+                    "review_count": "13",
+                    "review_score": "5.0",
+                    "claimed_by": 434683,
+                    "lawyer_name": "Michael Siegel",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_michael_siegel_900408_1522956266.jpg"
+                },
+                {
+                    "lawyer_id": 4530478,
+                    "address_id": 10459737,
+                    "standardized": "276 Fifth Avenue, Suite 704, New York, NY",
+                    "latlong": [
+                        "40.745892",
+                        "-73.986922"
+                    ],
+                    "review_count": "79",
+                    "review_score": "5.0",
+                    "claimed_by": 4812018,
+                    "lawyer_name": "Louis Russo",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_louis_russo_4530478_1555952441.jpg"
+                },
+                {
+                    "lawyer_id": 884950,
+                    "address_id": 8241382,
+                    "standardized": "60 E 42nd St, Suite 4600, New York, NY",
+                    "latlong": [
+                        "40.752196",
+                        "-73.978713"
+                    ],
+                    "review_count": "25",
+                    "review_score": "5.0",
+                    "claimed_by": 3039091,
+                    "lawyer_name": "Stuart Melnick",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_stuart_melnick_884950_1551303266.jpg"
+                },
+                {
+                    "lawyer_id": 1848744,
+                    "address_id": 9749924,
+                    "standardized": "18 East 41st St., 6th Floor, New York, NY",
+                    "latlong": [
+                        "40.752186",
+                        "-73.980486"
+                    ],
+                    "review_count": "50",
+                    "review_score": "5.0",
+                    "claimed_by": 411022,
+                    "lawyer_name": "Antranig Garibian",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_antranig_garibian_1848744_1522962296.jpg"
+                },
+                {
+                    "lawyer_id": 850207,
+                    "address_id": 6334758,
+                    "standardized": "324 W. 83rd Street, New York, NY",
+                    "latlong": [
+                        "40.787171",
+                        "-73.980441"
+                    ],
+                    "review_count": "28",
+                    "review_score": "4.892857142857143",
+                    "claimed_by": 1629858,
+                    "lawyer_name": "Victoria Brown",
+                    "headshot_url": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_victoria_brown_850207_1533828752.jpg"
+                }
+            ],
+            "Licenses": [
+                {
+                    "Title": "Licensed in New York\nfor 40 years",
+                    "State": "New York",
+                    "Acquired Date": "1985",
+                    "Status Pill": "Currently Registered",
+                    "Status Note": "No misconduct found"
+                }
+            ],
+            "Practice Areas": [
+                {
+                    "Title": null,
+                    "Percent": null,
+                    "Legend": null,
+                    "YearsCases": ""
+                }
+            ]
+        }
+    },
+    {
+        "Name": "Timothy Morrisroe Lynn",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/13202-ny-timothy-lynn-942526.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_timothy_lynn_942526_1522958303.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 28 years",
+        "Practice": "Practice Areas:\u00a0 Business, Tax, International Law",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Jonathan Eric Turco",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10013-ny-jonathan-turco-975402.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 24 years",
+        "Practice": "Practice Areas:\u00a0 Business, Internet",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Jeffrey T Croker",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/11743-ny-jeffrey-croker-997442.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 21 years",
+        "Practice": "Practice Areas:\u00a0 Business, Personal Injury, Real Estate and more",
+        "Website": null,
+        "Rate": "4.7",
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Diana Greco Attner",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/11530-ny-diana-attner-887773.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/887773_1717139425.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 37 years",
+        "Practice": "Practice Areas:\u00a0 Business, Litigation, Commercial and more",
+        "Website": "http://rcblaw.com/lawyer/Diana-Attner,-Associate_cp7302.htm",
+        "Rate": null,
+        "Number Phone": "(516) 927-2555",
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Ashur Barrett Kalb",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10036-ny-ashur-kalb-1003276.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 21 years",
+        "Practice": "Practice Areas:\u00a0 Business, Communications & Media, Entertainment and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Eric Scott Wagner",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10176-ny-eric-wagner-944944.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_eric_wagner_944944_1522954469.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 28 years",
+        "Practice": "Practice Areas:\u00a0 Business, Financial Markets and Services",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Richard Craig Hochman",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/11791-ny-richard-hochman-870605.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 39 years",
+        "Practice": "Practice Areas:\u00a0 Business, Real Estate, Estate Planning and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Jonathan David Silverstein",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/11735-ny-jonathan-silverstein-972839.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 24 years",
+        "Practice": "Practice Areas:\u00a0 Business, Personal Injury",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Daniel Joseph McKenna",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10603-ny-daniel-mckenna-957489.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/957489_1732114241.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 26 years",
+        "Practice": "Practice Areas:\u00a0 Business, Personal Injury, Real Estate and more",
+        "Website": "https://www.lamcklaw.com/",
+        "Rate": "5.0",
+        "Number Phone": "(914) 559-7392",
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Philip Joseph Ragona",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/02893-ri-philip-ragona-1903386.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_philip_ragona_1903386_1522962051.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 32 years",
+        "Practice": "Practice Areas:\u00a0 Business, Litigation",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Scott A London",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10032-ny-scott-london-1008933.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 20 years",
+        "Practice": "Practice Areas:\u00a0 Business, Contracts & Agreements, Insurance",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Stan D. Cohen",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10016-ny-stan-cohen-677275.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_stan_cohen_677275_1522959198.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 48 years",
+        "Practice": "Practice Areas:\u00a0 Business, Real Estate, Mediation and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Michaela Vrazdova",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10016-ny-michaela-vrazdova-5059998.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_michaela_vrazdova_5059998_1576100613.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 6 years",
+        "Practice": "Practice Areas:\u00a0 Business, Immigration",
+        "Website": null,
+        "Rate": "5.0",
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Sonia E. Miller",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10001-ny-sonia-miller-719246.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 26 years",
+        "Practice": "Practice Areas:\u00a0 Business, Privacy, Internet",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Talik Nathaniel Watson",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10036-ny-talik-watson-1786980.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_talik_watson_1786980_1522963543.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 17 years",
+        "Practice": "Practice Areas:\u00a0 Business, Contracts & Agreements, Corporate & Incorporation and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Beth Sara Neuhaus",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10021-ny-beth-neuhaus-866833.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 40 years",
+        "Practice": "Practice Areas:\u00a0 Business, Corporate & Incorporation",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Jennifer Lombardo",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10017-ny-jennifer-lombardo-993106.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/993106_1717133784.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 22 years",
+        "Practice": "Practice Areas:\u00a0 Business, Family, Child Custody and more",
+        "Website": null,
+        "Rate": "1.0",
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "James F. Castro-Blanco",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10604-ny-james-castroblanco-910662.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_james_castro_blanco_910662_1522954441.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 33 years",
+        "Practice": "Practice Areas:\u00a0 Business, Land Use & Zoning, Criminal Defense and more",
+        "Website": "http://www.wilsonelser.com",
+        "Rate": null,
+        "Number Phone": "(914) 594-5402",
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Andrew Alan Smith",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10013-ny-andrew-smith-3795386.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_andrew_smith_3795386_1522957568.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 15 years",
+        "Practice": "Practice Areas:\u00a0 Business, Real Estate, Copyright Infringement",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Donald William Mustico",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/14901-ny-donald-mustico-774413.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 50 years",
+        "Practice": "Practice Areas:\u00a0 Business, Estate Planning, Elder Law",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Steven David Uslaner",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10017-ny-steven-uslaner-881533.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_steven_uslaner_881533_1522959829.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 37 years",
+        "Practice": "Practice Areas:\u00a0 Business, Financial Markets and Services, Public Finance & Tax Exempt Finance and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": "(888) 780-1382",
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Michael Martens",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/12561-ny-michael-martens-4859115.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_michael_martens_4859115_1682530528.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 8 years",
+        "Practice": "Practice Areas:\u00a0 Business, Litigation, Real Estate and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "M.J. Williams",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10004-ny-mj-williams-3810678.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_m_j__williams_3810678_1522964261.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 15 years",
+        "Practice": "Practice Areas:\u00a0 Business, Intellectual Property, Administrative Law",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Jennifer Lombardo",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10017-ny-jennifer-lombardo-993106.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/993106_1717133784.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 22 years",
+        "Practice": "Practice Areas:\u00a0 Business, Family, Child Custody and more",
+        "Website": null,
+        "Rate": "1.0",
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "James F. Castro-Blanco",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10604-ny-james-castroblanco-910662.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_james_castro_blanco_910662_1522954441.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 33 years",
+        "Practice": "Practice Areas:\u00a0 Business, Land Use & Zoning, Criminal Defense and more",
+        "Website": "http://www.wilsonelser.com",
+        "Rate": null,
+        "Number Phone": "(914) 594-5402",
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Andrew Alan Smith",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10013-ny-andrew-smith-3795386.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_andrew_smith_3795386_1522957568.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 15 years",
+        "Practice": "Practice Areas:\u00a0 Business, Real Estate, Copyright Infringement",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Donald William Mustico",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/14901-ny-donald-mustico-774413.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 50 years",
+        "Practice": "Practice Areas:\u00a0 Business, Estate Planning, Elder Law",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Steven David Uslaner",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10017-ny-steven-uslaner-881533.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_steven_uslaner_881533_1522959829.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 37 years",
+        "Practice": "Practice Areas:\u00a0 Business, Financial Markets and Services, Public Finance & Tax Exempt Finance and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": "(888) 780-1382",
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Michael Martens",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/12561-ny-michael-martens-4859115.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_michael_martens_4859115_1682530528.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 8 years",
+        "Practice": "Practice Areas:\u00a0 Business, Litigation, Real Estate and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "M.J. Williams",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10004-ny-mj-williams-3810678.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_m_j__williams_3810678_1522964261.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 15 years",
+        "Practice": "Practice Areas:\u00a0 Business, Intellectual Property, Administrative Law",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Bruce John Macewen",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10025-ny-bruce-macewen-836912.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 44 years",
+        "Practice": "Practice Areas:\u00a0 Business, Securities Offerings",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Brian R Callahan",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10570-ny-brian-callahan-642376.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_brian_callahan_642376_1522954211.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 21 years",
+        "Practice": "Practice Areas:\u00a0 Business, Contracts & Agreements, Personal Injury and more",
+        "Website": null,
+        "Rate": "5.0",
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Lana Ting-Ya Yang",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10017-ny-lana-yang-972518.html",
+        "Picture": "https://images.avvo.com/avvo/cms/images/amos_assets/no-photo-v1-112x144.webp",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 24 years",
+        "Practice": "Practice Areas:\u00a0 Business, Corporate & Incorporation, Securities & Investment Fraud and more",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Mark Rodney Somerstein",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10020-ny-mark-somerstein-906836.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_mark_somerstein_906836_1522954438.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 34 years",
+        "Practice": "Practice Areas:\u00a0 Business, Bankruptcy & Debt",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "David Wesley Feeney",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/14850-ny-david-feeney-896720.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_david_feeney_896720_1522961256.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 35 years",
+        "Practice": "Practice Areas:\u00a0 Business, Litigation, Intellectual Property and more",
+        "Website": null,
+        "Rate": "5.0",
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Andrew Alan Kimler",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/11042-ny-andrew-kimler-1630742.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_andrew_kimler_1630742_1605021374.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 46 years",
+        "Practice": "Practice Areas:\u00a0 Business, Employment & Labor, Corporate & Incorporation and more",
+        "Website": null,
+        "Rate": "5.0",
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    },
+    {
+        "Name": "Joseph V. Cuomo",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/11553-ny-joseph-cuomo-910640.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_joseph_cuomo_910640_1522954441.jpg",
+        "Region": "New York, NY, USA",
+        "Description": null,
+        "License": "Business Lawyer Licensed for 33 years",
+        "Practice": "Practice Areas:\u00a0 Business, Venture Capital, International Law",
+        "Website": null,
+        "Rate": null,
+        "Number Phone": null,
+        "details": {
+            "Biography": null,
+            "Address": null,
+            "Licenses": [],
+            "Practice Areas": []
+        }
+    }
+]

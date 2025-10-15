@@ -1,0 +1,72 @@
+[
+    {
+        "Name": "Ian Edmund Scott",
+        "Specialty": "Business Law",
+        "Link": "https://www.avvo.com/attorneys/10016-ny-ian-scott-3819764.html",
+        "Picture": "https://images.avvo.com/avvo/ugc/images/head_shot/standard/lawyer_ian_scott_3819764_1522957326.jpg",
+        "Region": "New York, NY, USA",
+        "Description": "Harvard Law School immigration lawyer who works to solve immigration problems & secure approvals",
+        "License": "Business Lawyer Licensed for 14 years",
+        "Practice": "Practice Areas:\u00a0 Business, Immigration, Corporate & Incorporation",
+        "Website": "http://www.legalservicesincorporated.com",
+        "Rate": "5.0",
+        "Number Phone": "(877) 445-1679",
+        "details": {
+            "Biography": "Mr. Scott is the founder and president of Scott Legal, P.C.. He received a Juris Doctor degree from Harvard Law School where he was a Primary Editor on the Harvard Human Rights Journal. He received both an undergraduate degree and a Masters in Business Administration (M.B.A) degree from the University of Toronto where he was an Ontario Graduate Scholar. Mr. Scott is also a Certified Public Accountant (C.P.A.) and from 1999 to 2008, he worked at Credit Suisse Investment Bank on finance and banking transactional matters, risk management and the implementation of the Sarbanes Oxley regulatory requirements. Ian E. Scott also worked at the Bank of Montreal where he wrote accounting opinions on complex business transactions and he was an external auditor for Financial Institutions at Ernst & Young. Attorney Advertising.\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\nAs a lawyer and litigation associate at Cleary Gottlieb Steen & Hamilton, a top 10 Wall Street law firm, Mr. Scott worked on various matters including filing briefs and motions with the Court for securities litigations as well as complex corporate bankruptcies. In addition, Mr. Scott filed personal bankruptcy petitions for clients and worked on various matters including debt issuances, adoptions, unemployment insurance appeals, immigration petitions and other matters. Mr. Scott has also worked on complex contract development, negotiation and review. Finally, Mr. Scott has a strong immigration background and has filed both non-immigrant and immigrant petitions for clients.\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\nIn 2010, Mr. Scott published Fair Value Accounting: Friend or Foe? in the William & Mary Business Law Review. Mr. Scott has also published articles in the Lawyerist and The Student Appeal publications. He is also the author of The Law School Lowdown and owner of Law School & Bar Exam Success Tips blog.",
+            "Address": null,
+            "Location": [
+                {
+                    "address_id": 5398293,
+                    "location_id": 9920,
+                    "standardized": "2 Park Avenue, New York, NY, 10016",
+                    "latlong": [
+                        40.746297,
+                        -73.982494
+                    ]
+                }
+            ],
+            "Licenses": [
+                {
+                    "Title": "Licensed in New York\nfor 14 years",
+                    "State": "New York",
+                    "Acquired Date": "2011",
+                    "Status Pill": "Currently Registered",
+                    "Status Note": "No misconduct found"
+                },
+                {
+                    "Title": "Licensed in New Jersey\nfor 14 years",
+                    "State": "New Jersey",
+                    "Acquired Date": "2010",
+                    "Status Pill": "Active",
+                    "Status Note": "No misconduct found"
+                }
+            ],
+            "Practice Areas": [
+                {
+                    "Title": "Business",
+                    "Percent": "33%",
+                    "Legend": null,
+                    "YearsCases": ""
+                },
+                {
+                    "Title": "Corporate and Incorporation",
+                    "Percent": "33%",
+                    "Legend": "We look at business entity set up, partnership agreements, tax advice and more. Who better to help you with all of your business & contract needs than a law firm where the founder is a Certified Public Accountant (C.P.A) and a Corporate Lawyer. Let us guide you through your business set-up and ongoing contract and other support.",
+                    "YearsCases": "We look at business entity set up, partnership agreements, tax advice and more. Who better to help you with all of your business & contract needs than a law firm where the founder is a Certified Public Accountant (C.P.A) and a Corporate Lawyer. Let us guide you through your business set-up and ongoing contract and other support."
+                },
+                {
+                    "Title": "Immigration",
+                    "Percent": "33%",
+                    "Legend": "Scott Legal, P.C. is a New York based law firm offering business legal immigration expertise with a personal touch. We are the law firm for Business Owners, Investors and Entrepreneurs so we would be happy to help you with you E-2 Visa, your EB-5 Visa or your other Business Immigration needs. We will also gladly assist you with family based Visas for the family members of Investors.",
+                    "YearsCases": "Scott Legal, P.C. is a New York based law firm offering business legal immigration expertise with a personal touch. We are the law firm for Business Owners, Investors and Entrepreneurs so we would be happy to help you with you E-2 Visa, your EB-5 Visa or your other Business Immigration needs. We will also gladly assist you with family based Visas for the family members of Investors."
+                },
+                {
+                    "Title": "Other",
+                    "Percent": "1%",
+                    "Legend": null,
+                    "YearsCases": ""
+                }
+            ]
+        }
+    }
+]
