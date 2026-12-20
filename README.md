@@ -21,3 +21,19 @@ Use a virtual environment with Playwright, pandas, tqdm, and an Excel writer suc
 Start by inspecting the saved [response.html](response.html) and a sample JSON record. Compare profile links, names, and missing fields before merging a larger dataset. Keep an untouched copy of the original listing export so you can repeat the merge without collecting pages again.
 
 Use only permitted sources and keep personal data out of shared debugging examples.
+
+## Reconcile the exports
+
+Use the profile URL to follow a record from a listing page to its detail page and Excel row. Names alone can identify multiple people.
+
+| Symptom | First check |
+| --- | --- |
+| Fewer profiles than listing rows | Count distinct profile URLs across pages and cities. |
+| Detail fields are blank | Compare one saved profile with the selectors in [scraping_details.py](scraping_details.py). |
+| State totals differ after export | Compare the JSON and Excel files from the same collection run. |
+
+Keep unmatched rows in a separate review list so an incomplete profile does not disappear from the final count.
+
+---
+
+**Topics** · [python](https://github.com/topics/python) · [playwright](https://github.com/topics/playwright) · [pandas](https://github.com/topics/pandas) · [web-scraping](https://github.com/topics/web-scraping) · [excel](https://github.com/topics/excel) · [data-processing](https://github.com/topics/data-processing)
